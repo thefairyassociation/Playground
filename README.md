@@ -5,6 +5,8 @@ Claude Test 123
 
 Test 2 123
 
+Cursor test 123
+
 ## An Ode to GitHub
 
 In branches born from `main`'s embrace,
